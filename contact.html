@@ -1,0 +1,54 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — Chuma Hardware and Electronics</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav" style="justify-content:space-between">
+      <div class="brand"><div class="logo">CH</div><div>Chuma Hardware and Electronics<br><span style="font-weight:600;font-size:13px;color:var(--muted)">Kamkuywa</span></div></div>
+      <nav style="display:flex;gap:10px;align-items:center">
+        <a href="index.html">Home</a>
+        <a href="electricals.html">Electricals</a>
+        <a href="building.html">Building Materials</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container" style="padding-top:18px">
+    <div class="grid-2">
+      <div class="card">
+        <h2>Contact & WhatsApp Booking</h2>
+        <p class="muted">Send a booking request via WhatsApp and we'll confirm stock & delivery.</p>
+        <p><strong>WhatsApp</strong>: +254 708 895 688</p>
+        <p><strong>Payment</strong>: Till No. 08895</p>
+        <h4 style="margin-top:10px">Quick message</h4>
+        <textarea id="quickMsg" rows="5" style="width:100%;background:transparent;border:1px solid rgba(255,255,255,0.06);padding:8px;border-radius:8px;color:var(--muted)"></textarea>
+        <div style="margin-top:8px"><button id="sendQuick">Send on WhatsApp</button></div>
+      </div>
+      <aside class="card">
+        <h3>Visit us</h3>
+        <p class="muted">Chuma Hardware and Electronics, Kamkuywa</p>
+        <p class="muted">Open Mon-Sat • 8:00 — 18:00</p>
+        <a href="https://www.google.com/maps/search/Chuma+Hardware+Kamkuywa" target="_blank" style="color:var(--muted);text-decoration:underline">Open in Google Maps</a>
+      </aside>
+    </div>
+  </main>
+  <footer>
+    <div class="container">© 2025 Chuma Hardware and Electronics — Kamkuywa</div>
+  </footer>
+  <script src="script.js"></script>
+  <script>
+    document.getElementById('sendQuick').addEventListener('click', ()=>{
+      const msg = document.getElementById('quickMsg').value.trim() || 'Hi, I want to enquire about products.';
+      const text = encodeURIComponent('Hello Chuma Hardware and Electronics, ' + msg);
+      window.open('https://wa.me/254708895688?text=' + text, '_blank');
+    });
+  </script>
+</body>
+</html>
